@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Montserrat, sans-serif;
+    text-align: center;
+    color: #e0e1dd;
+}
+
+body{
+    height: 100vh;
+    background: linear-gradient(to top,#778da9,#415a77,#1b263b,#0d1b2a);
+}
+
+.heading{
+    height: 15vmin;
+    background: linear-gradient(to right,#778da9,#415a77,#1b263b,#0d1b2a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    font-size: 1.7rem;
+    color: #e0e1dd ;
+    border-bottom-right-radius: 1.5rem;
+    border-bottom-left-radius: 1.5rem;
+    border-bottom: 2px solid #e0e1dd;
+}
+
+.heading p{
+    text-shadow: .1rem .1rem .5rem #000;
+}
+
+.choices{
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+    gap: 4rem;
+    margin-top: 3rem;
+}
+
+img{
+    height: 200px;
+    width: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+img:hover{
+    opacity: 0.5;
+}
+
+.choice{
+    height: 210px;
+    width: 210px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.choice:hover{
+    background-color: #e0e1dd;
+}
+
+.score-board{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    font-weight: 500;
+    margin-top: 2rem;
+    gap: 10rem;
+}
+
+#user-score, #comp-score{
+    font-size: 4rem;
+}
+
+.msg-container{
+    margin-top: 2.5rem;
+}
+
+#msg{
+    background-color: #e0e1dd;
+    color: #0d1b2a;
+    font-size: 1rem;
+    font-weight: 700;
+    display: inline;
+    padding: .7rem;
+    border-radius: 1rem;
+}
+
+img:focus{
+    animation: round 2s ease-in-out;
+}
+
+@keyframes round{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+
+
+
